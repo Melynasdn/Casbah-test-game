@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Le Facteur de la Casbah — Jour 2</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #2b1d12; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; image-rendering: auto; box-shadow: 0 0 40px #000; }
+</style>
+</head>
+<body>
+<canvas id="jeu" width="1280" height="720"></canvas>
+<!-- la carte exportée depuis Tiled (Fichier > Exporter sous > JavaScript map) -->
+<script src="maps/jour2_iso.js"></script>
+<script src="js/histoire.js"></script>
+<script src="js/moteur_iso.js"></script>
+<script src="js/jeu.js"></script>
+<script>
+  // si la page est ouverte sans ses fichiers (par exemple directement dans le .zip), on explique quoi faire
+  if (typeof TileMaps === "undefined" || typeof chargerCarte === "undefined")
+    document.body.innerHTML = '<p style="color:#fbf3df;font:20px sans-serif;max-width:640px;text-align:center">Le jeu ne trouve pas ses fichiers.<br><br>Décompresse d\'abord le dossier (clic droit &gt; Extraire tout), puis ouvre <b>index.html</b> dans le dossier extrait,<br>ou ouvre directement <b>Facteur_Casbah_JEU.html</b>.</p>';
+</script>
+</body>
+</html>

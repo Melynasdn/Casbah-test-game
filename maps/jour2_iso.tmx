@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="isometric" renderorder="right-down" width="16" height="16" tilewidth="96" tileheight="48" infinite="0" nextlayerid="8" nextobjectid="45">
+ <tileset firstgid="1" source="casbah_iso.tsx"/>
+ <tileset firstgid="27" source="escalier_ouest.tsx"/>
+ <tileset firstgid="28" source="objets.tsx"/>
+ <tileset firstgid="40" source="personnages.tsx"/>
+ <layer id="1" name="Socle" width="16" height="16" offsety="64">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,
+12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12
+</data>
+ </layer>
+ <layer id="2" name="Sol0" width="16" height="16" offsety="0">
+  <data encoding="csv">
+2,1,3,1,1,4,1,2,4,1,4,1,1,1,3,3,
+1,1,1,4,3,1,4,1,1,4,1,4,4,3,1,1,
+1,4,1,2,3,1,4,1,4,2,4,1,1,4,4,1,
+2,1,4,1,4,1,4,1,3,4,3,2,3,4,3,2,
+2,1,1,1,1,4,2,4,3,2,3,2,4,1,1,4,
+3,1,2,1,3,3,1,1,4,4,2,2,2,4,3,4,
+3,1,1,2,3,1,1,2,4,3,2,3,2,1,3,2,
+1,4,1,3,1,1,2,1,1,3,3,3,1,1,3,3,
+4,2,1,3,4,2,3,2,3,1,1,1,1,1,1,1,
+1,3,4,1,2,2,1,1,3,4,2,4,4,2,1,4,
+4,1,3,4,3,3,3,3,1,3,3,1,1,1,1,3,
+1,1,2,4,1,1,1,4,1,4,1,2,4,1,1,1,
+4,3,1,2,2,4,2,3,1,1,3,3,3,3,2,1,
+1,1,2,2,3,1,4,1,1,4,2,1,4,1,4,2,
+1,2,4,2,1,2,1,4,4,4,2,1,4,1,1,3,
+1,1,4,3,2,1,1,2,3,2,1,4,2,3,2,2
+</data>
+ </layer>
+ <layer id="3" name="Blocs0" width="16" height="16" offsety="0">
+  <data encoding="csv">
+8,5,5,5,8,5,5,5,8,5,5,5,8,5,5,5,
+5,5,5,8,5,5,5,8,5,5,5,8,5,5,5,8,
+5,5,8,5,5,5,8,5,5,5,8,5,5,5,8,5,
+5,8,5,5,5,8,5,5,5,8,5,5,5,8,5,5,
+8,5,5,5,8,5,5,5,8,5,5,5,8,5,5,5,
+5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+13,0,0,26,0,0,0,0,0,0,0,0,26,0,0,0,
+6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+6,0,0,0,0,0,5,5,15,0,0,5,5,5,0,0,
+6,0,0,0,0,0,5,5,5,0,0,14,5,18,0,0,
+19,0,0,0,0,0,16,22,10,0,0,0,0,0,0,0,
+13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+5,0,0,0,0,0,0,0,0,0,0,0,0,6,10,0,
+17,0,0,0,0,0,0,0,0,0,0,0,0,16,5,0,
+5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="4" name="Sol1" width="16" height="16" offsety="-64">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1,1,1,1,3,1,2,1,3,4,4,1,3,2,1,
+0,1,3,1,3,1,3,2,1,3,3,3,1,1,1,1,
+0,1,1,4,3,1,4,4,3,2,1,4,4,1,1,1,
+0,1,4,1,3,1,1,1,2,1,2,4,1,4,2,2,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="5" name="Blocs1" width="16" height="16" offsety="-64">
+  <data encoding="csv">
+9,5,7,5,18,5,9,5,14,5,5,5,18,5,14,9,
+6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+8,0,0,0,0,0,6,8,0,0,0,10,5,6,0,0,
+5,0,0,0,0,0,10,5,10,0,0,0,24,0,0,0,
+5,0,0,0,0,0,0,5,5,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+5,0,0,0,0,0,0,0,0,0,0,0,0,10,5,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,
+23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="6" name="Blocs2" width="16" height="16" offsety="-128">
+  <data encoding="csv">
+11,9,5,11,0,5,11,9,0,11,7,5,0,7,0,11,
+10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="7" name="Objets">
+  <object id="1" name="yacine" type="depart" gid="40" x="312.0" y="648.0" width="84" height="104">
+  </object>
+  <object id="2" name="sofiane" type="pnj" gid="46" x="216.0" y="624.0" width="84" height="104">
+   <properties>
+    <property name="perso" type="string" value="sofiane"/>
+   </properties>
+  </object>
+  <object id="3" name="lounes" type="pnj" gid="45" x="360.0" y="561.6" width="84" height="104">
+   <properties>
+    <property name="perso" type="string" value="lounes"/>
+   </properties>
+  </object>
+  <object id="4" name="zohra" type="pnj" gid="41" x="76.8" y="552.0" width="84" height="104">
+   <properties>
+    <property name="perso" type="string" value="zohra"/>
+    <property name="apres" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="5" name="said" type="pnj" gid="42" x="312.0" y="556.8" width="84" height="104">
+   <properties>
+    <property name="perso" type="string" value="said"/>
+    <property name="apres" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="6" name="nadia" type="pnj" gid="43" x="547.2" y="72.0" width="84" height="104">
+   <properties>
+    <property name="perso" type="string" value="nadia"/>
+    <property name="apres" type="int" value="3"/>
+   </properties>
+  </object>
+  <object id="7" name="Ammi Rachid" type="porte" x="408.0" y="50.4">
+   <properties>
+    <property name="lettre" type="int" value="4"/>
+    <property name="z" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="8" name="" type="porte" x="216.0" y="50.4">
+   <properties>
+    <property name="lettre" type="int" value="0"/>
+    <property name="z" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="9" name="Nadia" type="porte" x="600.0" y="50.4">
+   <properties>
+    <property name="lettre" type="int" value="3"/>
+    <property name="z" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="10" name="" type="porte" x="696.0" y="50.4">
+   <properties>
+    <property name="lettre" type="int" value="0"/>
+    <property name="z" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="11" name="" type="porte" x="50.4" y="120.0">
+   <properties>
+    <property name="lettre" type="int" value="0"/>
+    <property name="z" type="int" value="1"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="12" name="" type="porte" x="50.4" y="312.0">
+   <properties>
+    <property name="lettre" type="int" value="0"/>
+    <property name="z" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="13" name="Khalti Zohra" type="porte" x="50.4" y="552.0">
+   <properties>
+    <property name="lettre" type="int" value="1"/>
+    <property name="z" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="14" name="" type="porte" x="50.4" y="648.0">
+   <properties>
+    <property name="lettre" type="int" value="0"/>
+    <property name="z" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="15" name="Ammi Saïd" type="porte" x="312.0" y="530.4">
+   <properties>
+    <property name="lettre" type="int" value="2"/>
+    <property name="z" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="16" name="" type="porte" x="434.4" y="408.0">
+   <properties>
+    <property name="lettre" type="int" value="0"/>
+    <property name="z" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="17" name="" type="porte" x="552.0" y="482.4">
+   <properties>
+    <property name="lettre" type="int" value="0"/>
+    <property name="z" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="18" name="" type="porte" x="648.0" y="482.4">
+   <properties>
+    <property name="lettre" type="int" value="0"/>
+    <property name="z" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="19" name="" type="porte" x="648.0" y="674.4">
+   <properties>
+    <property name="lettre" type="int" value="0"/>
+    <property name="z" type="int" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="20" name="etal" type="deco" gid="35" x="504.0" y="600.0" width="94" height="116">
+   <properties>
+    <property name="solide" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="21" name="figuier" type="deco" gid="34" x="691.2" y="288.0" width="129" height="130">
+   <properties>
+    <property name="solide" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="22" name="figuier" type="deco" gid="34" x="120.0" y="168.0" width="129" height="130">
+   <properties>
+    <property name="solide" type="int" value="1"/>
+    <property name="z" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="23" name="citronnier" type="deco" gid="29" x="67.2" y="460.8" width="50" height="70">
+   <properties>
+    <property name="solide" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="24" name="citronnier" type="deco" gid="29" x="595.2" y="691.2" width="50" height="70">
+   <properties>
+    <property name="solide" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="25" name="linge" type="deco" gid="33" x="508.8" y="734.4" width="119" height="113">
+  </object>
+  <object id="26" name="figuier" type="deco" gid="34" x="499.2" y="307.2" width="129" height="130">
+   <properties>
+    <property name="solide" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="27" name="geranium" type="deco" gid="28" x="739.2" y="508.8" width="39" height="53">
+  </object>
+  <object id="28" name="basilic" type="deco" gid="30" x="62.4" y="600.0" width="36" height="49">
+  </object>
+  <object id="29" name="geranium" type="deco" gid="28" x="446.4" y="499.2" width="39" height="53">
+  </object>
+  <object id="30" name="basilic" type="deco" gid="30" x="268.8" y="542.4" width="36" height="49">
+  </object>
+  <object id="31" name="bougainvillier" type="deco" gid="31" x="307.2" y="62.4" width="58" height="68">
+   <properties>
+    <property name="z" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="32" name="bougainvillier" type="deco" gid="31" x="67.2" y="172.8" width="58" height="68">
+   <properties>
+    <property name="z" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="33" name="geranium" type="deco" gid="28" x="652.8" y="62.4" width="39" height="53">
+   <properties>
+    <property name="z" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="34" name="basilic" type="deco" gid="30" x="508.8" y="62.4" width="36" height="49">
+   <properties>
+    <property name="z" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="35" name="linge" type="deco" gid="33" x="604.8" y="96.0" width="119" height="113">
+   <properties>
+    <property name="z" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="36" name="chat" type="chat" gid="36" x="249.6" y="124.8" width="32" height="43">
+   <properties>
+    <property name="z" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="37" name="lanterne" type="deco" gid="32" x="350.4" y="49.0" width="37" height="50">
+   <properties>
+    <property name="z" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="38" name="lanterne" type="deco" gid="32" x="460.8" y="49.0" width="37" height="50">
+   <properties>
+    <property name="z" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="39" name="geranium" type="pot" gid="28" x="24.0" y="408.0" width="39" height="53">
+   <properties>
+    <property name="z" type="int" value="2"/>
+    <property name="dc" type="int" value="1"/>
+    <property name="dr" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="40" name="geranium" type="pot" gid="28" x="408.0" y="456.0" width="39" height="53">
+   <properties>
+    <property name="z" type="int" value="2"/>
+    <property name="dc" type="int" value="1"/>
+    <property name="dr" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="41" name="geranium" type="pot" gid="28" x="552.0" y="456.0" width="39" height="53">
+   <properties>
+    <property name="z" type="int" value="2"/>
+    <property name="dc" type="int" value="0"/>
+    <property name="dr" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="42" name="geranium" type="pot" gid="28" x="264.0" y="24.0" width="39" height="53">
+   <properties>
+    <property name="z" type="int" value="3"/>
+    <property name="dc" type="int" value="0"/>
+    <property name="dr" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="43" name="geranium" type="pot" gid="28" x="24.0" y="744.0" width="39" height="53">
+   <properties>
+    <property name="z" type="int" value="2"/>
+    <property name="dc" type="int" value="1"/>
+    <property name="dr" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="44" name="geranium" type="pot" gid="28" x="648.0" y="412.8" width="39" height="53">
+   <properties>
+    <property name="z" type="int" value="2"/>
+    <property name="dc" type="int" value="1"/>
+    <property name="dr" type="int" value="0"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>
